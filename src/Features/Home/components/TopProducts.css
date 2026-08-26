@@ -1,0 +1,47 @@
+.custom-btn {
+  background: transparent;
+  border: 2px solid #2b8c5e;
+  color: #2b8c5e;
+  padding: 12px 32px;
+  border-radius: 60px;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  transition: all 0.35s ease;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(43, 140, 94, 0.03);
+}
+
+.custom-btn span {
+  display: inline-block;
+  transition: transform 0.3s ease;
+  font-size: 1.2rem;
+}
+
+.custom-btn:hover {
+  background: #2b8c5e;
+  color: #fff;
+  box-shadow: 0 12px 32px rgba(43, 140, 94, 0.30);
+  border-color: #2b8c5e;
+}
+
+.custom-btn:hover span {
+  transform: translateX(6px) scale(1.1);
+}
+
+
+section.py-5 {
+  background: linear-gradient(180deg, #f8faff 0%, #ffffff 100%);
+}
+
+
+.bg-white.rounded-4.p-2 {
+  transition: box-shadow 0.3s ease;
+}
+
+.bg-white.rounded-4.p-2:hover {
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.12) !important;
+}
